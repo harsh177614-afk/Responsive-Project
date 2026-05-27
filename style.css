@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    width: 100%;
+    height:100vh;
+    background-color: blue;
+      font-family: "Instrument Serif", serif;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+     gap:60px;
+    width: 100%;
+     height:10%;
+     background-color: blanchedalmond;
+}
+
+.nav-ctr input{
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+.nav-rgt button{
+    padding: 10px 20px;
+    background-color: chocolate;
+    color: white;
+    border-radius: 20px;
+    font-size: 15px;
+}
+.nav-rgt button:hover{
+    background-color: black;
+}
+
+.box{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    height:90%;
+
+}
+.box1{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width:20%;
+    height:60%;
+    background-color: azure;
+    padding: 0px 10px;
+     text-align: center;
+     border-radius: 20px;
+}
+.box1 img{
+    width:80%;
+    height: 60%;
+    object-fit: cover;
+
+}
+
+
+@media (max-width:600px) {
+   .box{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 20px 0px;
+    /* height: 150%; */
+   }
+   nav{
+     width: 100%;
+     flex-direction: column;
+     gap: 10px;
+     height: 15%;
+     
+   }
+    .nav-lft{
+        font-size: 10px;
+    }
+    .box{
+        height: 85%;
+    }
+
+   .box1{
+    width: 80%;
+    height: 28%;
+   }
+    .box1 img{
+        width: 40%;
+        height: 30%;
+        object-fit: cover;
+    }
+    #main{
+        height: 150vh;
+        
+    }
+}
